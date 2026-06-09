@@ -6,8 +6,8 @@ Download and run the Tibles IPFS node on your desktop. Keeping a node running he
 
 | Platform | File                                           |
 | -------- | ---------------------------------------------- |
-| macOS    | [TiblesIPFS.dmg](./TiblesIPFS.dmg)             |
-| Windows  | [TiblesIPFS_Setup.exe](./TiblesIPFS_Setup.exe) |
+| macOS    | [TiblesIPFS.dmg](https://github.com/Tibles/tibles-ipfs/releases/latest/download/TiblesIPFS.dmg)             |
+| Windows  | [TiblesIPFS_Setup.exe](https://github.com/Tibles/tibles-ipfs/releases/latest/download/TiblesIPFS_Setup.exe) |
 
 ## Installation
 
